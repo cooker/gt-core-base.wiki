@@ -1,1 +1,1 @@
-目录
+* [首页](https://github.com/cooker/gt-core-base/wiki)
